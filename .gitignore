@@ -1,6 +1,29 @@
-*.txt
+# Dependências
+node_modules/
+
+# Pastas de saída de backup
+basebackup/
+dumpbackup/
+
+# Arquivos de backup e compressão
 *.part-*
 *.tar
 *.lz4
 *.zst
+*.7z
 *.7z.*
+*.gz
+*.dump
+*.backup
+
+# Logs
+*.log
+
+# Credenciais
+.env
+.env.*
+pgpass.conf
+.pgpass
+
+.history
+node_modules

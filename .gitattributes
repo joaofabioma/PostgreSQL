@@ -1,0 +1,13 @@
+* text=auto eol=lf
+
+*.cmd text eol=crlf
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+
+*.tar binary
+*.lz4 binary
+*.zst binary
+*.7z binary
+*.gz binary
+*.dump binary
+*.backup binary
