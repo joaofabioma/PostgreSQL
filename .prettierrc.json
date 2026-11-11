@@ -1,0 +1,14 @@
+{
+  "plugins": ["prettier-plugin-sql"],
+  "endOfLine": "lf",
+  "overrides": [
+    {
+      "files": "*.sql",
+      "options": {
+        "language": "postgresql",
+        "keywordCase": "upper",
+        "tabWidth": 4
+      }
+    }
+  ]
+}
