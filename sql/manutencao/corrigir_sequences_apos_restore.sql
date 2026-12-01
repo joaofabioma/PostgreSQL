@@ -28,8 +28,8 @@ BEGIN
         JOIN pg_namespace nseq ON nseq.oid = s.relnamespace
         JOIN pg_sequence ps ON ps.seqrelid = s.oid
         WHERE d.classid = 'pg_class'::regclass
-          AND d.deptype ANY(ARRAY['a', 'i'])      -- 'a' = serial/OWNED BY, 'i' = identity
-          AND c.relkind ANY(ARRAY['r', 'p'])      -- tabelas comuns e particionadas
+          AND d.deptype = ANY(ARRAY['a', 'i'])      -- 'a' = serial/OWNED BY, 'i' = identity
+          AND c.relkind = ANY(ARRAY['r', 'p'])      -- tabelas comuns e particionadas
           AND s.relkind = 'S'
           AND a.attnum > 0
           AND NOT a.attisdropped
